@@ -1,0 +1,14 @@
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/bin/Debug/net10.0/CertDiscap
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/bin/Debug/net10.0/CertDiscap.deps.json
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/bin/Debug/net10.0/CertDiscap.runtimeconfig.json
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/bin/Debug/net10.0/CertDiscap.dll
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/bin/Debug/net10.0/CertDiscap.pdb
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.AssemblyInfoInputs.cache
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.AssemblyInfo.cs
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.dll
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/refint/CertDiscap.dll
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.pdb
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/CertDiscap.genruntimeconfig.cache
+/home/bender/Descargas/sc_copcerdiscap_mad/CertDiscap/obj/Debug/net10.0/ref/CertDiscap.dll
