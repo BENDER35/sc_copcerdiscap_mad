@@ -1,0 +1,24 @@
+name: Mirror GitHub -> GitLab
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Saltar mirror inverso
+        id: check
+        run: |
+          if git log -1 --pretty=%B | grep -q '\[skip mirror\]'; then echo "skip=true" >> "$GITHUB_OUTPUT"; else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Push a GitLab
+        if: steps.check.outputs.skip != 'true'
+        env:
+          GL_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          git fetch --unshallow 2>/dev/null || true
+          GL_NAME="${GL_NAME:-BENDER_5000/${GITHUB_REPOSITORY#*/}}"
+          git remote add gl "https://oauth2:${GL_TOKEN}@gitlab.com/${GL_NAME}.git" 2>/dev/null || git remote set-url gl "https://oauth2:${GL_TOKEN}@gitlab.com/${GL_NAME}.git"
+          git push gl "HEAD:refs/heads/${GITHUB_REF_NAME}" --force

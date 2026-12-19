@@ -1,0 +1,13 @@
+stages: [mirror]
+variables:
+  GIT_DEPTH: "0"
+mirror-a-github:
+  stage: mirror
+  image: alpine/git:latest
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+  script:
+    - |
+      if git log -1 --pretty=%B | grep -q '\[skip mirror\]'; then echo "Omitido"; exit 0; fi
+    - git remote add gh "https://x-access-token:${GH_TOKEN}@github.com/BENDER35/${CI_PROJECT_NAME}.git" 2>/dev/null || git remote set-url gh "https://x-access-token:${GH_TOKEN}@github.com/BENDER35/${CI_PROJECT_NAME}.git"
+    - git push gh "HEAD:refs/heads/${CI_COMMIT_REF_NAME}" --force || true
